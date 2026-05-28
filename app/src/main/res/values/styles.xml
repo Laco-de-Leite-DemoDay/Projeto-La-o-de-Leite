@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.LacoDeLeite" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F7EEFF</item>
+        <item name="android:navigationBarColor">#EEDCFF</item>
+    </style>
+</resources>

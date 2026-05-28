@@ -1,0 +1,33 @@
+# Android / Gradle
+.gradle/
+build/
+**/build/
+
+# Android Studio
+.idea/
+*.iml
+
+# Configuracao local da maquina
+local.properties
+
+# Arquivos gerados
+captures/
+*.apk
+*.aab
+*.ap_
+
+# Assinaturas e chaves privadas
+*.jks
+*.keystore
+key.properties
+
+# Logs e arquivos grandes de memoria
+*.log
+*.hprof
+
+# Guia interno do projeto
+GUIA_DO_PROJETO.txt
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
